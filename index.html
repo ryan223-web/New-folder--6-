@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>CSS Text Styling Demo</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="container">
+    <header>
+      <h1>CSS Text Styling — Interactive Examples</h1>
+      <p class="intro">This activity introduces common CSS text styling properties with live examples and the CSS used to produce them.</p>
+    </header>
+
+    <section class="example">
+      <h2>Color & Font</h2>
+      <p class="ex color">This is <strong>color</strong> and a custom <em>font-family</em>.</p>
+      <pre class="code">.color { color: #d35400; font-family: 'Segoe UI', Tahoma, sans-serif; }</pre>
+    </section>
+
+    <section class="example">
+      <h2>Size, Weight & Style</h2>
+      <p class="ex size-weight">Large, bold, and italic text.</p>
+      <pre class="code">.size-weight { font-size: 1.6rem; font-weight: 700; font-style: italic; }</pre>
+    </section>
+
+    <section class="example">
+      <h2>Text Transform & Letter/Word Spacing</h2>
+      <p class="ex spacing">Uppercase, spaced letters, and wider words.</p>
+      <pre class="code">.spacing { text-transform: uppercase; letter-spacing: 0.12em; word-spacing: 8px; }</pre>
+    </section>
+
+    <section class="example">
+      <h2>Text Decoration</h2>
+      <p class="ex decoration">Underlined, wavy, colored decoration.</p>
+      <pre class="code">.decoration { text-decoration: underline wavy #2980b9; text-decoration-thickness: 2px; }</pre>
+    </section>
+
+    <section class="example">
+      <h2>Text Shadow</h2>
+      <p class="ex shadow">Text with shadow for depth.</p>
+      <pre class="code">.shadow { text-shadow: 2px 2px 4px rgba(0,0,0,0.35); }</pre>
+    </section>
+
+    <section class="example">
+      <h2>Text Alignment & Indent</h2>
+      <p class="ex indent">This paragraph is center-aligned and indented on the first line to show alignment and `text-indent`.</p>
+      <pre class="code">.indent { text-align: center; text-indent: 2em; }</pre>
+    </section>
+
+    <section class="example">
+      <h2>Line Height & White-space</h2>
+      <p class="ex line-height">This paragraph demonstrates increased line-height for readability and preserved whitespace (with line breaks preserved).</p>
+      <pre class="code">.line-height { line-height: 1.9; white-space: pre-wrap; }</pre>
+    </section>
+
+    <section class="example">
+      <h2>Overflow, Truncation & Wrapping</h2>
+      <p class="ex trunc">This is a long sentence intended to show text-overflow with an ellipsis when the container is narrow. Resize the window to see the effect.</p>
+      <pre class="code">.trunc { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }</pre>
+    </section>
+
+    <section class="example">
+      <h2>Word Break & Hyphens</h2>
+      <p class="ex break">Averylongwordthatmightneedtobreak gracefully across lines when `word-break` and `hyphens` are used.</p>
+      <pre class="code">.break { word-break: break-word; hyphens: auto; }</pre>
+    </section>
+
+    <footer>
+      <h3>Try it</h3>
+      <p>Open <code>style.css</code> and tweak values (colors, sizes, spacing) to see live changes when you reload this page.</p>
+    </footer>
+  </main>
+</body>
+</html>

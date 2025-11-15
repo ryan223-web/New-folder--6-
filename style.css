@@ -1,0 +1,40 @@
+/* Basic layout */
+:root{ --accent:#2980b9; --muted:#555; }
+body{ font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; margin:24px; background:#f7fbff; color:#222; }
+.container{ max-width:950px; margin:0 auto; }
+header h1{ margin-bottom:0.25rem; }
+.intro{ margin-top:0; color:var(--muted); }
+.example{ background:#fff; border:1px solid #e3eef9; padding:14px; margin:14px 0; border-radius:6px; }
+.example h2{ margin:0 0 8px 0; font-size:1.05rem; color:var(--accent); }
+.ex{ margin:0 0 12px 0; }
+.code{ background:#0f1724; color:#d1f5ff; padding:8px; border-radius:4px; overflow:auto; font-family:Consolas, Monaco, 'Courier New', monospace; font-size:0.9rem; }
+
+/* 1. Color & font-family */
+.color{ color:#d35400; font-family: 'Segoe UI', Tahoma, sans-serif; }
+
+/* 2. Font size, weight, style */
+.size-weight{ font-size:1.6rem; font-weight:700; font-style:italic; }
+
+/* 3. Transform & spacing */
+.spacing{ text-transform:uppercase; letter-spacing:0.12em; word-spacing:8px; }
+
+/* 4. Decoration */
+.decoration{ text-decoration-line: underline; text-decoration-style: wavy; text-decoration-color: #2980b9; text-decoration-thickness: 2px; }
+
+/* 5. Shadow */
+.shadow{ text-shadow: 2px 2px 4px rgba(0,0,0,0.35); }
+
+/* 6. Alignment & indent */
+.indent{ text-align:center; text-indent:2em; }
+
+/* 7. Line height & white-space */
+.line-height{ line-height:1.9; white-space: pre-wrap; }
+
+/* 8. Truncation */
+.trunc{ width:100%; max-width:420px; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+
+/* 9. Word break & hyphens */
+.break{ width:100%; max-width:420px; word-break:break-word; hyphens:auto; }
+
+/* Responsive hint */
+@media (max-width:600px){ .size-weight{ font-size:1.2rem; } .code{ font-size:0.8rem; } }
